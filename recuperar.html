@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar Contraseña</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 10px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 350px;
+      transition: 0.3s ease;
+    }
+    h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 12px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #13123c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #0e0c64;
+    }
+
+    /* 📱 Celulares */
+    @media (max-width: 480px) {
+      .card {
+        width: 100%;
+        padding: 20px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      input, button {
+        font-size: 14px;
+        padding: 10px;
+      }
+    }
+
+    /* 📲 Tablets */
+    @media (min-width: 481px) and (max-width: 768px) {
+      .card {
+        width: 80%;
+      }
+      h2 {
+        font-size: 24px;
+      }
+      input, button {
+        font-size: 15px;
+      }
+    }
+
+    /* 💻 Laptops / PCs */
+    @media (min-width: 769px) {
+      .card {
+        width: 400px;
+      }
+      h2 {
+        font-size: 26px;
+      }
+      input, button {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Código de verificación</h2>
+    <input type="text" id="codigo" placeholder="Ingrese el código">
+    <button id="btnVerificar">Verificar</button>
+  </div>
+
+  <script>
+    document.getElementById("btnVerificar").addEventListener("click", () => {
+      const codigoIngresado = document.getElementById("codigo").value.trim();
+      if(codigoIngresado === "18122480"){
+        window.location.href = "estudiante.html"; 
+      } else {
+        alert("❌ Código incorrecto. Intente nuevamente.");
+      }
+    });
+  </script>
+</body>
+</html>

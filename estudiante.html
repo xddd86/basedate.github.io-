@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Información del Estudiante</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 15px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+    p {
+      margin: 8px 0;
+      font-size: 15px;
+      color: #333;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background: #13123c;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #0e0c64;
+    }
+
+    /* 📱 Celulares */
+    @media (max-width: 480px) {
+      .card {
+        padding: 15px;
+        border-radius: 8px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      p {
+        font-size: 13px;
+      }
+      .btn {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+      }
+    }
+
+    /* 📲 Tablets */
+    @media (min-width: 481px) and (max-width: 768px) {
+      .card {
+        max-width: 500px;
+        padding: 20px;
+      }
+      h2 {
+        font-size: 24px;
+      }
+      p {
+        font-size: 14px;
+      }
+    }
+
+    /* 💻 Laptops/PC */
+    @media (min-width: 769px) {
+      .card {
+        max-width: 600px;
+      }
+      h2 {
+        font-size: 26px;
+      }
+      p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Información del Estudiante</h2>
+    <p><strong>Nombre:</strong> Pepito</p>
+    <p><strong>Apellidos:</strong> Flores Pérez</p>
+    <p><strong>DNI:</strong> 74589632</p>
+    <p><strong>Padre:</strong> Enrique Flores</p>
+    <p><strong>Madre:</strong> Stefani Pérez</p>
+    <p><strong>Colegio:</strong> I.E. Newton</p>
+    <p><strong>Fecha de nacimiento:</strong> 15/03/2008</p>
+    
+    <a href="index.html" class="btn">Volver al Login</a>
+  </div>
+</body>
+</html>

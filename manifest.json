@@ -1,0 +1,10 @@
+{
+    "name": "Proyecto Newton QR",
+    "short_name": "NewtonQR",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#f0f4f3",
+    "theme_color": "#13123c",
+    "description": "Proyecto Newton QR — acceso offline a datos de estudiantes."
+  }
+  
